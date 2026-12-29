@@ -18,6 +18,10 @@ python3 tests/validate.py
 ```
 Os arquivos de saída são `dist/quorum-chatgpt-v1.0.0.zip` e `dist/quorum-claude-v1.0.0.zip`. O ZIP ChatGPT é um plugin privado com manifesto; o ZIP Claude é uma Agent Skill independente. Não são intercambiáveis.
 
+No Windows, use `python` no lugar de `python3` quando esse for o nome do interpretador instalado. Os textos usam UTF-8 e quebras de linha LF. Consulte [AGENTS.md](AGENTS.md) para as instruções de desenvolvimento, manutenção e versionamento. Os ZIPs originais na raiz são artefatos históricos; novas gerações ficam em `dist/`, ignorado pelo Git.
+
+A validação automatizada cobre manifesto, referências, integridade e equivalência dos pacotes com a fonte. Os [cenários comportamentais](tests/cenarios.md) exigem execução manual em cada plataforma; não são aprovados pelo teste estrutural nem validam acesso ao Kommo ou regras financeiras atuais.
+
 ## Uso no ChatGPT
 Crie/instale o plugin privado pelo Plugin Creator a partir do ZIP ChatGPT quando a conta permitir. O proprietário compartilha o plugin conforme o ambiente e permissões disponíveis. Habilite o plugin Quorum e instale, autentique e disponibilize o plugin/conector do Kommo na sessão atual. Consulte apenas a conta autorizada da Quorum. Um chat por lead; informe nome ou ID. Exemplos: “Analise o lead 123 e sugira a resposta”, “Só a mensagem”, “Gere uma nota de resumo para o Kommo”. Sem conector, forneça histórico manual.
 

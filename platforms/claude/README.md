@@ -1,0 +1,3 @@
+# Claude — Agent Skill
+
+O pacote contém a pasta consultor-vendas com SKILL.md e referências, sem manifesto específico do ChatGPT. Instale/importa a skill ZIP na interface de Skills quando disponível na conta Claude, ou copie a pasta para o diretório de skills suportado pelo cliente Claude utilizado. Habilite a skill e a integração Kommo compatível, autenticada pelo usuário, na sessão atual. Não pressupomos disponibilidade de integração nativa nem equivalência de formatos de plugin. Caso não haja conector, forneça história/cadastro manualmente. Teste com cenários fictícios antes de usar dados reais; a instalação em Claude não foi testada nesta entrega.
