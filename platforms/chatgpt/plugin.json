@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quorum-sales-assistant",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Copiloto comercial interno da Quorum Construtora para atendimento, qualificação, retomadas, agendamento e recomendações de registros no Kommo.",
   "author": {"name": "Quorum Construtora"},
   "keywords": ["vendas", "imóveis", "Kommo", "Quorum"],
@@ -13,7 +13,7 @@
         "longDescription": "Apoia consultores da Quorum com mensagens contextualizadas, qualificação, acompanhamento de leads e recomendações no funil. Requer conexão externa ao Kommo para consultas ao CRM; aceita histórico manual.",
         "developerName": "Quorum Construtora",
         "capabilities": ["Interactive"],
-        "defaultPrompt": "Analise o lead pelo nome ou ID no Kommo e sugira a próxima mensagem, orientação e registro."
+        "defaultPrompt": "Ajude-me com um atendimento comercial a partir do contexto que eu trouxer, seja resumo, mensagem ou print."
       }
     }
   }

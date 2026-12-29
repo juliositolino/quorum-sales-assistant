@@ -11,8 +11,8 @@
   `platforms/claude/README.md` descreve a instalação da Agent Skill no Claude.
 - `scripts/build.py` empacota a fonte; `tests/validate.py` valida a estrutura e
   a equivalência dos pacotes. `tests/cenarios.md` contém os testes manuais.
-- Na finalização da 1.0.0, limite alterações a estruturação, documentação,
-  correções necessárias à validação e empacotamento, sem novas funcionalidades.
+- A estrutura da 1.0.0 está finalizada. Nas versões seguintes, limite alterações
+  ao escopo solicitado pelo usuário e preserve as tags de versões anteriores.
 
 ## Regras de conteúdo e integrações
 
@@ -24,6 +24,10 @@
 - O Kommo é uma dependência externa, instalada, autenticada e habilitada pelo
   usuário na sessão atual. Este projeto não implementa uma API Kommo nem
   incorpora credenciais. Testes estruturais não exigem acesso ao CRM.
+- O contexto pode vir de mensagens, resumos ou prints, sem consulta obrigatória
+  ao CRM. Nunca use navegador ou automação de interface para acessar o Kommo
+  ou extrair conversas; use somente os dados disponíveis no conector e peça
+  contexto ao consultor quando faltar histórico de mensagens.
 - O assistente orienta; o usuário revisa e envia mensagens. Preserve as regras
   de autorização explícita para ações externas definidas na skill.
 - Não invente conteúdo do Método Fechamento Invertido. Mantenha a referência
