@@ -2,6 +2,12 @@
 
 A Quorum é uma construtora que oferece casas em Presidente Prudente, São Paulo, para pessoas que buscam o primeiro imóvel e famílias que desejam trocar de casa. Pode oferecer casas prontas, em construção ou na planta, conforme unidade e disponibilidade confirmadas pela equipe.
 
+## Rascunho do perfil ideal
+
+Hipótese inicial aprovada para refinamento, não critério automático de seleção ou recusa: público de massa, casas populares, frequentemente primeira casa, pessoas que moram de aluguel ou com os pais e buscam casa própria/independência. O responsável imagina maior concentração entre 25 e 40 anos e perfil frequentemente assalariado, com compra por financiamento e planejamento dos recursos para entrada.
+
+Idade e vínculo de trabalho descrevem essa hipótese, não restringem atendimento. Outros perfis podem ter necessidades compatíveis. Avaliar individualmente necessidade, opção disponível e condições da compra; não presumir capacidade, aprovação ou inviabilidade pela faixa etária, profissão ou valor isolado. Dificuldade atual de composição financeira deve ser explicada com base no caso avaliado, preservando retomada futura. Ver [treinamento](fechamento-invertido.md) e [condições financeiras](financiamento-condicoes.md).
+
 ## Modelos
 - Casa Essencial — 50 m²: dois quartos, sem suíte.
 - Casa Família — 60 m²: dois quartos, sendo uma suíte.
